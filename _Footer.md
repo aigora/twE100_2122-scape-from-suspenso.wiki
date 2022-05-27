@@ -24,7 +24,7 @@ dificultades  y posibles palabras del ahorcado
 
 ![image](https://user-images.githubusercontent.com/79968665/170782674-88bad6d6-3681-4582-bf27-608a4ebba38d.png)
 
-
+funcionamiento del ahorcado
 
 ![image](https://user-images.githubusercontent.com/79968665/170782782-ab8b4772-a307-462e-a8c3-999daa55b347.png)
 
