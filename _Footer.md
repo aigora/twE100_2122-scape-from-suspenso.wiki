@@ -83,9 +83,11 @@ adivinar la palabra o fallarla
 
 ![image](https://user-images.githubusercontent.com/79968665/170786742-4c1b3a42-2f5c-4a2a-aaf4-e0c01d4a3be1.png)
 
+calculo de la puntuacion
+
+![image](https://user-images.githubusercontent.com/79968665/170787572-815dbab0-2d7a-44c9-aa73-eb984691cf41.png)
 
 
-![image](https://user-images.githubusercontent.com/79968665/170771894-b2531b7d-5776-45a9-820f-9e0fe7690bf9.png)
 
 la puntuacion en este juego viene dada en funcion del numero de aciertos necesitados para resolver el minijuego, cuantos mas intentos uses menor sera el valor de la puntuación.
 
